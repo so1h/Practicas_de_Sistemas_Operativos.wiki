@@ -11,3 +11,5 @@
 
 [4 Paginación en Minix 3.1.2a (32 bits/2 niveles)](https://github.com/so1h/Practicas_de_Sistemas_Operativos/wiki/4-Paginaci%C3%B3n-en-Minix-3.1.2a-(32-bits-2-niveles))
 
+
+
