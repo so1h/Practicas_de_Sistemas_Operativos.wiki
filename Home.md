@@ -1,15 +1,14 @@
 # Prácticas de Sistemas Operativos (Pedro Pablo)
 
-                                                                                       
-          Minix 3.1.2a                       qemu-2.11.0
+Minix 3.1.2a                       qemu-2.11.0
 
-[1 Toma de contacto con el software de prácticas](https://github.com/so1h/Practicas_de_Sistemas_Operativos/wiki/1-Toma-de-contacto-con-el-software-de-pr%C3%A1cticas)
+1. [1 Toma de contacto con el software de prácticas](https://github.com/so1h/Practicas_de_Sistemas_Operativos/wiki/1-Toma-de-contacto-con-el-software-de-pr%C3%A1cticas)
 
-[2 Uso de llamadas al sistema](https://github.com/so1h/Practicas_de_Sistemas_Operativos/wiki/2-Uso-de-llamadas-al-sistema-(3-sesiones))
+2. [2 Uso de llamadas al sistema](https://github.com/so1h/Practicas_de_Sistemas_Operativos/wiki/2-Uso-de-llamadas-al-sistema-(3-sesiones))
 
-[3 Planificación de procesos en Minix 3.1.2a](https://github.com/so1h/Practicas_de_Sistemas_Operativos/wiki/3-Planificaci%C3%B3n-de-procesos-en-Minix-3.1.2a)
+3. [3 Planificación de procesos en Minix 3.1.2a](https://github.com/so1h/Practicas_de_Sistemas_Operativos/wiki/3-Planificaci%C3%B3n-de-procesos-en-Minix-3.1.2a)
 
-[4 Paginación en Minix 3.1.2a (32 bits/2 niveles)](https://github.com/so1h/Practicas_de_Sistemas_Operativos/wiki/4-Paginaci%C3%B3n-en-Minix-3.1.2a-(32-bits-2-niveles))
+4. [4 Paginación en Minix 3.1.2a (32 bits/2 niveles)](https://github.com/so1h/Practicas_de_Sistemas_Operativos/wiki/4-Paginaci%C3%B3n-en-Minix-3.1.2a-(32-bits-2-niveles))
 
-[5 Análisis del sistema de ficheros](https://github.com/so1h/Practicas_de_Sistemas_Operativos/wiki/5-An%C3%A1lisis-del-sistema-de-ficheros)
+5. [5 Análisis del sistema de ficheros](https://github.com/so1h/Practicas_de_Sistemas_Operativos/wiki/5-An%C3%A1lisis-del-sistema-de-ficheros)
 
