@@ -5,3 +5,4 @@
 
 [1 Toma de contacto con el software de prácticas](https://github.com/so1h/Practicas_de_Sistemas_Operativos/wiki/1-Toma-de-contacto-con-el-software-de-pr%C3%A1cticas)
 
+[2 Uso de llamadas al sistema (3 sesiones)](https://github.com/so1h/Practicas_de_Sistemas_Operativos/wiki/2-Uso-de-llamadas-al-sistema-(3-sesiones))
