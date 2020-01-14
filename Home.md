@@ -2,7 +2,7 @@
 
 ![Minix 3.1.2a](https://github.com/so1h/Practicas_de_Sistemas_Operativos/blob/master/doc/minix64.png)
 
-![Minix 3.1.2a](https://github.com/so1h/Practicas_de_Sistemas_Operativos/blob/master/doc/black_and_orange_qemu_head-64x64 (1).png)
+![Minix 3.1.2a](https://github.com/so1h/Practicas_de_Sistemas_Operativos/blob/master/doc/black_and_orange_qemu_head-64x64.png)
 
 1. [Toma de contacto con el software de prácticas](https://github.com/so1h/Practicas_de_Sistemas_Operativos/wiki/1-Toma-de-contacto-con-el-software-de-pr%C3%A1cticas)
 
