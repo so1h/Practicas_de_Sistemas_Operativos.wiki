@@ -14,13 +14,13 @@ El cambio puntual mencionado consistirá en la inclusión de una biblioteca [e9_
 
 Lo deseable es que la entrega y evaluación de esta práctica se realice durante la sesión de prácticas en el laboratorio. Los alumnos que no hayan podido asistir o que por cualquier motivo no les haya dado tiempo a completar la práctica, puede hacer entrega de la misma en horas de tutorías o a través de Moodle. Los ficheros a entregar son:
 
-* Fichero de imagen de disco duro minix3hd.qcow (con el kernel modificado, compilado y la nueva imagen de arranque de minix instalada). Comprimir el fichero con WinZip o 7-Zip (minix3hd.zip, minix3hd.7z)
+* Fichero de imagen de disco duro **minix3hd.qcow** (con el kernel modificado, compilado y la nueva imagen de arranque de minix instalada). Comprimir el fichero con WinZip o 7-Zip (minix3hd.zip, minix3hd.7z)
 
-* Fichero minix_1.png mostrando la pantalla de arranque de Minix con el nuevo mensaje de Copyright indicando el nombre completo del alumno
+* Fichero **minix_1.png** mostrando la pantalla de arranque de Minix con el nuevo mensaje de Copyright indicando el nombre completo del alumno
 
-* Fichero minix_2.png mostrando la ventana del hyperterminal con el mensaje  de Copyright indicando el nombre completo del alumno
+* Fichero **minix_2.png** mostrando la ventana del hyperterminal con el mensaje  de Copyright indicando el nombre completo del alumno
 
-* Fichero minix_3.png mostrando los registros DR0 y DR1 conteniendo 0xbaca1a00 y el número de matrícula del alumno (sin letras), respectivamente.
+* Fichero **minix_3.png** mostrando los registros DR0 y DR1 conteniendo 0xbaca1a00 y el número de matrícula del alumno (sin letras), respectivamente.
 
 Plazo de entrega por Moodle hasta el 15 de octubre de 2019.
 
