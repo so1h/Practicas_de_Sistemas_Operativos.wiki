@@ -18,6 +18,6 @@
 
 Sitio original: [https://moodle.upm.es](https://moodle.upm.es/titulaciones/oficiales/course/view.php?id=7634)
 
-Minix 3.1.2a: [https://moodle.upm.es](https://www.minix3.org] ![Minix 3.1.2a](https://github.com/so1h/Practicas_de_Sistemas_Operativos/blob/master/doc/minix64.png)
+Minix 3.1.2a: [https://www.minix3.org](https://www.minix3.org) ![Minix 3.1.2a](https://github.com/so1h/Practicas_de_Sistemas_Operativos/blob/master/doc/minix64.png)
 
 **qemu 2.11.0** ![qemu 2.11.0](https://github.com/so1h/Practicas_de_Sistemas_Operativos/blob/master/doc/black_and_orange_qemu_head-64x64.png)
