@@ -5,7 +5,7 @@ Los objetivos de esta práctica son:
 
 Se supone que el alumno ha cursado (o está cursando) la asignatura de [Taller de Sistemas Operativos](http://www.etsisi.upm.es/escuela/dptos/si/docencia/asigs/taller-de-sistemas-operativos-2014).
 
-El tutorial practica1 (PP).docx se utilizará durante todo el curso como manual de referencia que documenta el uso del software de prácticas. Nos remitiremos a él durante la realización de las demás prácticas, de manera que el alumno deberá tener presentes los contenidos de practica1 (PP).docx, aunque haya concluido ya su realización. 
+El tutorial [practica1 (PP).docx](https://github.com/so1h/Practicas_de_Sistemas_Operativos/blob/master/PRACT1/practica1%20(PP).docx) se utilizará durante todo el curso como manual de referencia que documenta el uso del software de prácticas. Nos remitiremos a él durante la realización de las demás prácticas, de manera que el alumno deberá tener presentes los contenidos de practica1 (PP).docx, aunque haya concluido ya su realización. 
 
 El cambio puntual mencionado consistirá en la inclusión de una biblioteca e9_system.h en el núcleo de MINIX 3 que permitirá escribir el saludo (announce) de Minix en /usr/src/kernel/main.c a través del puerto de entrada/salida 0xE9 haciendo uso de la función e9_printf ofrecida por esa biblioteca.
 
