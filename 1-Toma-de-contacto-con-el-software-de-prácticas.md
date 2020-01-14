@@ -28,12 +28,8 @@ Notas de la práctica 1 (22/10/2019) [asistencia(X) ; nota sobre 0,5].
 
 Los alumnos que tienen ya nota no tienen que hacer la entrega indicada anteriormente.
 
- 
+[PRACT1.zip](https://github.com/so1h/Practicas_de_Sistemas_Operativos/blob/master/PRACT1/PRACT1.zip)
 	
-PRACT1.zip PRACT1.zip
- 
+[practica1 (PP).docx](https://github.com/so1h/Practicas_de_Sistemas_Operativos/blob/master/PRACT1/practica1 (PP).docx)
 	
-practica1 (PP).docx practica1 (PP).docx
- 
-	
-practica1 (PP).pdf practica1 (PP).pdf 
+[practica1 (PP).pdf](https://github.com/so1h/Practicas_de_Sistemas_Operativos/blob/master/PRACT1/practica1 (PP).pdf) 
