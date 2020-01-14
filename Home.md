@@ -1,5 +1,9 @@
 # Prácticas de Sistemas Operativos (Pedro Pablo)
 
+![Minix 3.1.2a](https://github.com/so1h/Practicas_de_Sistemas_Operativos/blob/master/doc/minix64.png)
+
+![Minix 3.1.2a](https://github.com/so1h/Practicas_de_Sistemas_Operativos/blob/master/doc/black_and_orange_qemu_head-64x64 (1).png)
+
 1. [Toma de contacto con el software de prácticas](https://github.com/so1h/Practicas_de_Sistemas_Operativos/wiki/1-Toma-de-contacto-con-el-software-de-pr%C3%A1cticas)
 
 2. [Uso de llamadas al sistema](https://github.com/so1h/Practicas_de_Sistemas_Operativos/wiki/2-Uso-de-llamadas-al-sistema-(3-sesiones))
