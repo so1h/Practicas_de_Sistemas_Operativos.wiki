@@ -1,7 +1,4 @@
 # Prácticas de Sistemas Operativos (Pedro Pablo)
-_______________________________ ![Minix 3.1.2a](https://github.com/so1h/Practicas_de_Sistemas_Operativos/blob/master/doc/minix64.png)  ____________________ ![qemu 2.11.0](https://github.com/so1h/Practicas_de_Sistemas_Operativos/blob/master/doc/black_and_orange_qemu_head-64x64.png) _______________________________
-
-______________________________ **Minix 3.1.2a** ________________ **qemu 2.11.0** ____________________________
 
 1. [Toma de contacto con el software de prácticas](https://github.com/so1h/Practicas_de_Sistemas_Operativos/wiki/1-Toma-de-contacto-con-el-software-de-pr%C3%A1cticas)
 
@@ -20,3 +17,7 @@ ______________________________ **Minix 3.1.2a** ________________ **qemu 2.11.0**
 ***
 
 Sitio original: [https://moodle.upm.es](https://moodle.upm.es/titulaciones/oficiales/course/view.php?id=7634)
+
+**Minix 3.1.2a** ![Minix 3.1.2a](https://github.com/so1h/Practicas_de_Sistemas_Operativos/blob/master/doc/minix64.png)
+
+**qemu 2.11.0** ![qemu 2.11.0](https://github.com/so1h/Practicas_de_Sistemas_Operativos/blob/master/doc/black_and_orange_qemu_head-64x64.png)
