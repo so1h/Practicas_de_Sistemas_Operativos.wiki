@@ -3,7 +3,7 @@ Los objetivos de esta práctica son:
 * Familiarizarse con el trasvase de ficheros desde Windows a MINIX y viceversa.
 * Recompilar MINIX 3 introduciendo un cambio puntual en el código fuente del núcleo.
 
-Se supone que el alumno ha cursado (o está cursando) la asignatura de Taller de Sistemas Operativos.
+Se supone que el alumno ha cursado (o está cursando) la asignatura de [Taller de Sistemas Operativos](http://www.etsisi.upm.es/escuela/dptos/si/docencia/asigs/taller-de-sistemas-operativos-2014).
 
 El tutorial practica1 (PP).docx se utilizará durante todo el curso como manual de referencia que documenta el uso del software de prácticas. Nos remitiremos a él durante la realización de las demás prácticas, de manera que el alumno deberá tener presentes los contenidos de practica1 (PP).docx, aunque haya concluido ya su realización. 
 
