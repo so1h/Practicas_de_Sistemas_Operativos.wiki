@@ -10,9 +10,7 @@
 
 5. [Análisis del sistema de ficheros](https://github.com/so1h/Practicas_de_Sistemas_Operativos/wiki/5-An%C3%A1lisis-del-sistema-de-ficheros)
 
-Fuentes de Minix 3.1.2a: 
-
-   [https://github.com/Stichting-MINIX-Research-Foundation](https://github.com/Stichting-MINIX-Research-Foundation/minix/tree/R3.1.2)
+6. [Fuentes de Minix 3.1.2a](https://github.com/Stichting-MINIX-Research-Foundation/minix/tree/R3.1.2)
 
 ***
 
