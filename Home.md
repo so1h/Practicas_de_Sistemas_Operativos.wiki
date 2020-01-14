@@ -12,11 +12,11 @@
 
 ***
 
-[   Fuentes de Minix 3.1.2a](https://github.com/Stichting-MINIX-Research-Foundation/minix/tree/R3.1.2)
+Sitio original: [https://moodle.upm.es](https://moodle.upm.es/titulaciones/oficiales/course/view.php?id=7634)
 
 ***
 
-Sitio original: [https://moodle.upm.es](https://moodle.upm.es/titulaciones/oficiales/course/view.php?id=7634)
+[Fuentes de Minix 3.1.2a](https://github.com/Stichting-MINIX-Research-Foundation/minix/tree/R3.1.2)
 
 Minix 3.1.2a: [https://www.minix3.org](https://www.minix3.org) ![Minix 3.1.2a](https://github.com/so1h/Practicas_de_Sistemas_Operativos/blob/master/doc/minix64.png)
 
