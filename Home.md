@@ -12,7 +12,7 @@
 
 ***
 
-[Fuentes de Minix 3.1.2a](https://github.com/Stichting-MINIX-Research-Foundation/minix/tree/R3.1.2)
+[   Fuentes de Minix 3.1.2a](https://github.com/Stichting-MINIX-Research-Foundation/minix/tree/R3.1.2)
 
 ***
 
