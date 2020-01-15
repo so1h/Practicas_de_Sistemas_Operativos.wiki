@@ -14,6 +14,8 @@
 
 Sitio original: [https://moodle.upm.es](https://moodle.upm.es/titulaciones/oficiales/course/view.php?id=7634)
 
+Asignatura: [http://sistemas operativos](http://www.etsisi.upm.es/escuela/dptos/si/docencia/asigs/sistemas-operativos-2014)
+
 ***
 
 [Fuentes de Minix 3.1.2a](https://github.com/Stichting-MINIX-Research-Foundation/minix/tree/R3.1.2)
