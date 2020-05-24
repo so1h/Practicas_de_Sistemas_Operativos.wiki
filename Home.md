@@ -23,3 +23,6 @@ Asignatura: [http://sistemas operativos](http://www.etsisi.upm.es/escuela/dptos/
 [https://www.minix3.org](https://www.minix3.org) ![Minix 3.1.2a](https://github.com/so1h/Practicas_de_Sistemas_Operativos/blob/master/doc/minix64.png)
 
 [https://www.qemu.org](https://www.qemu.org) ![qemu 2.11.0](https://github.com/so1h/Practicas_de_Sistemas_Operativos/blob/master/doc/black_and_orange_qemu_head-64x64.png)
+
+[https://github.com/so1h/Practicas_de_Sistemas_Operativos/blob/master/v86/minix3.html](https://github.com/so1h/Practicas_de_Sistemas_Operativos/blob/master/v86/minix3.html) ![qemu 2.11.0](https://github.com/so1h/Practicas_de_Sistemas_Operativos/blob/master/doc/black_and_orange_qemu_head-64x64.png)
+
